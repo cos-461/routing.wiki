@@ -7,7 +7,7 @@ This wiki contains all the information you’ll need for the Routing Project, pa
 
 In this project, you and your classmates will build and operate your own miniature Internet.  
 
-Your primary goal? **Achieving end-to-end connectivity** across 60 Autonomous Systems (ASes) composed of hundreds of network devices. Along the way, you will:
+Your primary goal? **Achieving end-to-end connectivity** across 70 Autonomous Systems (ASes) composed of hundreds of network devices. Along the way, you will:
 
 - Experiment with core switching and routing technologies used on today’s Internet.
 - Face the same challenges real-world network operators encounter.
